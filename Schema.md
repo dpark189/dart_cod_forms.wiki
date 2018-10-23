@@ -2,7 +2,7 @@
 
 ## Users
 
-note: user authentication will be handled by Devise.
+note: user authentication will be handled by Devise so not all the details will be reflected here for user tables.
 
 Project request was to not require individual account admins and logistics members to have their own login credentials rather these accounts will be shared by departments.
 
