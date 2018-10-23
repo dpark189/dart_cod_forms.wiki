@@ -1,6 +1,7 @@
 ## Minimum Viable Product features
 note: items with "*" will be visible on their "show" page but will not be shown in the index by default
 
+* Test suite using rspec
 * Logistics and Accounting staff need to be able to view placed orders according to the shipment dates and the following attributes: 
   1. Shipment date
   2. Invoice number (? might not be necessary)
