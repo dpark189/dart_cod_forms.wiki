@@ -1,6 +1,6 @@
 ## Minimum Viable Product features
 
-* Logistics and Admins need to be able to view placed orders according to the dates deliveries are shipped and the following attributes: 
+* Logistics and Admins need to be able to view placed orders according to the shipment dates and the following attributes: 
   1. Shipment date
   2. Invoice number (? might not be necessary)
   3. Route number 
