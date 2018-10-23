@@ -20,8 +20,8 @@ note: items with "*" will be visible on their "show" page but will not be shown 
     * list of possible reasons why full amount is not paid 
   16. Reason aka: notes
     * more detailed description of reason
-* Logistics and Admin team members have to be able to edit numbers 8-15, more specifically:
-  * Logistics only need to be able to edit 9, 11 and 12
+* Logistics and Accounting team members have to be able to edit numbers 8-15, more specifically:
+  * Logistics need to be able to edit 9, 11 and 12
   * Admins should have access to all the fields
 * Users should always have the ability to view accounts with outstanding balances
 * Accounts that are fully paid should no longer be visible by default
