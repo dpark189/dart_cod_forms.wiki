@@ -13,24 +13,8 @@ note: TBD if individual accounts should be implemented, will assume it is not ne
 | Column Name | Data type | details |
 | ----------- | --------- | ------- |
 | id | integer | primary key |
-| username | string | "Admin" |
-| timestamps | date |  |
-
-
-### Accounts Admin
-
-| Column Name | Data type | details |
-| ----------- | --------- | ------- |
-| id | integer | primary key |
-| username | string | "Accounts" |
-| timestamps | date |  |
-
-### Logistics
-
-| Column Name | Data type | details |
-| ----------- | --------- | ------- |
-| id | integer | primary key |
-| username | string | "Logistics" |
+| username | string | required, unique |
+| role | string | required, included in [logistics, accounting] |
 | timestamps | date |  |
 
 ### Accounts
