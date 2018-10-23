@@ -54,5 +54,5 @@ note: TBD if individual accounts should be implemented, will assume it is not ne
 | timestamps | date |  |
 
 
-NC* - need clarification
+NC* - need clarification <br/>
 list* - will update with list of reason codes when received
