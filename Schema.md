@@ -14,28 +14,40 @@ note: TBD if individual accounts should be implemented, will assume it is not ne
 | ----------- | --------- | ------- |
 | id | integer | primary key |
 | username | string | required, unique |
+| encrypted_password | string |   |
+| reset_password_token | string |   |
+| reset_password_sent_at | datetime |   |
+| remember_created_at | datetime |   |
+| created_at | datetime |   |
+| updated_at | datetime |   |
 | role | string | required, included in [logistics, accounting] |
-| timestamps | date |  |
 
 ### Accounts
 
 | Column Name | Data type | details |
 | ----------- | --------- | ------- |
 | id | integer | primary key |
-| shipment_date | integer | required |
+| ship_date | integer | required |
 | invoice_number | integer | NC* |
 | route_number | integer | required |
 | customer_id | integer | required |
 | customer | string | required |
 | amount_owed | integer | required |
 | extra | NC* | NC* |
-| received | boolean | required, default: false |
+| amount_received | boolean | required, default: false |
 | amount_credit | integer | NC*|
-| received_in_check_or_cash | integer |  |
-| logistics_checker | string | required if certain fields have values |
+| received_as_check_or_cash | integer |  |
+| logistics_agent_initials | string | required if certain fields have values |
 | reason_code | string | validates value's inclusion in given list* |
-| reason_detail | string |  |
-| timestamps | date |  |
+| reason_detail | string |   |
+| credit | integer |  |
+| accounting_completed| boolean |   |
+| location | string |   |
+| logistics_completed | boolean |   |
+| logistics_completed_date | datetime |   |
+| accounting_completed_date | datetime |   |
+| created_at | datetime |   |
+| updated_at | datetime |   |
 
 
 NC* - need clarification <br/>
