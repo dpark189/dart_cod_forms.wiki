@@ -28,14 +28,14 @@ note: TBD if individual accounts should be implemented, will assume it is not ne
 | ----------- | --------- | ------- |
 | id | integer | primary key |
 | ship_date | integer | required |
-| invoice_number | integer | NC* |
+| invoice_number | integer |  |
 | route_number | integer | required |
 | customer_id | integer | required |
 | customer | string | required |
 | amount_owed | integer | required |
-| extra | NC* | NC* |
+| extra | integer |   |
 | amount_received | boolean | required, default: false |
-| amount_credit | integer | NC*|
+| amount_credit | integer |   |
 | received_as_check_or_cash | integer |  |
 | logistics_agent_initials | string | required if certain fields have values |
 | reason_code | string | validates value's inclusion in given list* |
