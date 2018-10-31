@@ -27,7 +27,7 @@ note: TBD if individual accounts should be implemented, will assume it is not ne
 | Column Name | Data type | details |
 | ----------- | --------- | ------- |
 | id | integer | primary key |
-| ship_date | integer | required |
+| ship_date | string | required |
 | invoice_number | integer |  |
 | route_number | integer | required |
 | customer_id | string | required |
