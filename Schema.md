@@ -29,7 +29,7 @@ note: TBD if individual accounts should be implemented, will assume it is not ne
 | id | integer | primary key |
 | ship_date | string | required |
 | invoice_number | integer |  |
-| route_number | integer | required |
+| route_number | string | required |
 | customer_id | string | required |
 | customer | string | required |
 | amount_owed | integer | required |
