@@ -30,7 +30,7 @@ note: TBD if individual accounts should be implemented, will assume it is not ne
 | ship_date | integer | required |
 | invoice_number | integer |  |
 | route_number | integer | required |
-| customer_id | integer | required |
+| customer_id | string | required |
 | customer | string | required |
 | amount_owed | integer | required |
 | extra | integer |   |
