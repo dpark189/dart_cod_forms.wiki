@@ -28,7 +28,7 @@ note: TBD if individual accounts should be implemented, will assume it is not ne
 | ----------- | --------- | ------- |
 | id | integer | primary key |
 | ship_date | string | required |
-| invoice_number | integer |  |
+| invoice_number | string |  |
 | route_number | string | required |
 | customer_id | string | required |
 | customer | string | required |
