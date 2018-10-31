@@ -36,7 +36,7 @@ note: TBD if individual accounts should be implemented, will assume it is not ne
 | extra | float |   |
 | amount_received | float |   |
 | amount_credit | float |   |
-| received_as_check_or_cash | float |  |
+| received_as_check_or_cash | string | can accept check # or string "cash" |
 | logistics_agent_initials | string | required if certain fields have values |
 | reason_code | string | validates value's inclusion in given list |
 | reason_detail | string |   |
