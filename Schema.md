@@ -34,7 +34,7 @@ note: TBD if individual accounts should be implemented, will assume it is not ne
 | customer | string | required |
 | amount_owed | integer | required |
 | extra | integer |   |
-| amount_received | boolean | required, default: false |
+| amount_received | integer |   |
 | amount_credit | integer |   |
 | received_as_check_or_cash | integer |  |
 | logistics_agent_initials | string | required if certain fields have values |
